@@ -1,0 +1,88 @@
+# Rahi Rahman — Independent Software Developer
+
+> Rahi Rahman (Md Rahi Rahman) is an independent software developer based in Pabna, Rajshahi Division, Bangladesh. He builds native Android apps in Kotlin, cross-platform Flutter products, and full-stack Next.js web platforms, shipping complete products from architecture and interface design through production release.
+
+## About
+
+- Name: Rahi Rahman
+- Alternate name: Md Rahi Rahman
+- Role: Independent Software Developer
+- Location: Pabna, Rajshahi Division, Bangladesh (GMT+6)
+- Website: https://rahirahman.site
+- Email: hello@rahirahman.site
+- WhatsApp: https://wa.me/8801336166870
+- Facebook: https://www.facebook.com/rahi.rahman.f.m02
+- Availability: Available for freelance projects, custom product builds, and long-term collaborations
+
+## Core Expertise
+
+- Native Android development with Kotlin
+- Cross-platform mobile apps with Flutter and Dart
+- Full-stack web platforms with Next.js, React, and TypeScript
+- Backend APIs with Node.js, REST contracts, webhooks, and FCM push notifications
+- Firebase Authentication, Cloud Firestore, Cloud Messaging, and real-time sync
+- Payment gateway integration for cards and mobile banking in Bangladesh
+- Interface systems with Tailwind CSS, solid surfaces, and token-driven layouts
+- Mobile app architecture and end-to-end product delivery
+
+## Flagship Products
+
+### TeamOPS
+
+- Live site: https://teamops-test.vercel.app
+- Case study: https://rahirahman.site/work/teamops
+- Platform: Android app plus Next.js web admin console
+- Stack: Flutter, Next.js, Firebase, REST APIs
+- Summary: Workforce operations suite combining attendance check-in, team chat, leave requests, and payroll runs in one role-based system. Staff use a Flutter app with offline-tolerant check-ins while managers use a Next.js console backed by shared Firestore data and security rules.
+- Highlights: One-tap attendance and live rosters, shift-level team chat, payroll calculated from verified attendance, leave requests with payroll awareness, and role-based access for staff, managers, and admins.
+
+### Wearix
+
+- Live site: https://wearixbd.store
+- Case study: https://rahirahman.site/work/wearix
+- Platform: Web storefront plus operations admin
+- Stack: Next.js, Firebase, Tailwind CSS, Payment Gateway
+- Summary: Full-stack e-commerce storefront and operations admin platform for a clothing label, with card and mobile-banking checkout through a secure local payment gateway.
+- Highlights: Fast catalog and cart experience, verified server-side payments, transactional stock reservation to prevent overselling, order management, inventory control, and product administration.
+
+### NearWaves
+
+- Case study: https://rahirahman.site/work/nearwaves
+- Platform: Android mobile app with a serverless Node.js backend
+- Stack: Flutter, Node.js, Firebase Admin, FCM Push
+- Summary: Real-time Flutter proximity messaging app that lets users opt in, discover people nearby, and start conversations instantly, with a serverless Node.js notification engine fanning events out to devices.
+- Highlights: Opt-in nearby discovery, real-time one-to-one messaging, push notifications delivered through FCM, expiring presence sessions, and privacy controls that are pausable and revocable.
+
+### ShareLy
+
+- Case study: https://rahirahman.site/work/sharely
+- Platform: Native Android app built with Kotlin
+- Stack: Kotlin, Android, Wi-Fi Direct / Local Server, Zero-Compression
+- Summary: High-speed native Android file-sharing app for transferring apps, files, photos, and videos in 100% original quality — both offline and online — without requiring the receiving device to install the app.
+- Highlights: Zero-compression byte-for-byte transfers, full original quality for APKs, 4K video, high-resolution photos, and documents, offline Wi-Fi Direct / local server mode plus online sharing workflows, a browser-based zero-app receiver via QR code or link, and a live transfer queue with per-file progress.
+
+## Engineering Process
+
+1. System Architecture — Map the data model, user roles, and constraints before interface work; choose a stack that stays small, predictable, and easy to extend.
+2. Interface Craft — Design interfaces as systems with solid surfaces, clear hierarchy, fluid motion, and legible states across screen sizes.
+3. Full-Stack Engineering — Build clients, APIs, and data layers together so mobile apps, admin consoles, and payment rails share one clean contract.
+4. Production Ship — Handle deployment, release checks, QA and performance passes, and handover documentation so products stay maintainable after launch.
+
+## Beyond Code
+
+- Competitive Gaming & Free Fire Esports — Competitive Free Fire gameplay and a deep interest in the Free Fire Esports ecosystem: tournament strategy, squad coordination, and clutch decision-making under pressure. Competitive gaming sharpens fast, calm problem-solving in software engineering.
+- UI Motion & Interaction Lab — Self-directed experiments with physics-based micro-interactions, smooth transitions, and interface choreography.
+- Rapid Product Tinkering — Turning spontaneous late-night ideas into working prototypes and exploring emerging developer workflows.
+- Offline Recharge & Exploration — Local exploration, coffee, and screen-free mental resets that keep creative focus sharp.
+
+## Contact
+
+- WhatsApp (preferred, instant): https://wa.me/8801336166870
+- Email: mailto:hello@rahirahman.site
+- Facebook: https://www.facebook.com/rahi.rahman.f.m02
+
+## Optional
+
+- Sitemap: https://rahirahman.site/sitemap.xml
+- Robots: https://rahirahman.site/robots.txt
+- Open Graph image: https://rahirahman.site/opengraph-image
